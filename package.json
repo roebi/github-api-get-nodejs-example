@@ -6,6 +6,6 @@
     "example": "node index.js"
   },
   "dependencies": {
-    "github-api-get": "^0.4.5"
+    "github-api-get": "^0.4.6"
   }
 }
