@@ -7,5 +7,8 @@
   },
   "dependencies": {
     "github-api-get": "^0.4.6"
+  },
+  "overrides": {
+    "underscore": "^1.13.8"
   }
 }
